@@ -1,0 +1,2 @@
+# Sitemap extension for Stagen
+
