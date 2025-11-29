@@ -1,0 +1,13 @@
+---
+layout: _blank
+---
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {{- range .Pages }}
+    {{- if not (or (or .IsHidden .IsDraft) .IsSystem) }}
+    <url>
+        <loc>{{ .Url }}</loc>
+        <lastmod>{{ .ChangedAt }}</lastmod>
+    </url>
+    {{- end -}}
+    {{ end -}}
+</urlset>
