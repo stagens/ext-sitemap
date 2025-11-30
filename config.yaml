@@ -5,3 +5,11 @@ author:
   name: Denis Vidog
   email: github@doubleds.ru
   website: https://den4k.space
+generators:
+  - name: sitemap.xml
+    source:
+      type: data
+    template:
+      name: sitemap.xml
+    data:
+      - id: sitemap
